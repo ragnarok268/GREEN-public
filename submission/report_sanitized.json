@@ -1,0 +1,20 @@
+{
+  "GREEN_submission_summary": {
+    "valid_rate_%": 100.0,
+    "token_saving_% (meanstdev)": "72.7  7.7",
+    "latency_improve_% (meanstdev)": "23.6  9.6",
+    "scaling_example_per_1M_baseline_tokens": {
+      "saved_tokens": 727000,
+      "energy_kWh_range_estimate": [
+        7.27,
+        36.35
+      ],
+      "household_days_range_estimate": [
+        0.24,
+        1.21
+      ],
+      "note": "Energy/household conversions are illustrative ranges for context, not audited facility measurements."
+    },
+    "artifact_zip": "C:\\Users\\Brandon Caylor\\Desktop\\hackathon\\green\\green_artifact.zip"
+  }
+}
